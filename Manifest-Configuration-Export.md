@@ -2,36 +2,31 @@ This is the proposed manifest for exporting configuration options
 
 ```json
 {
-  "manifest_type": "joomla.configuration.export",
+  "export_type": "joomla.configuration.export",
+  "export_date": "",
   "joomla_version": "",
   "data": [
     {
-      "extension_name": "",
-      "extension_type": "",
+      "extension_name": "com_jgive",
+      "extension_type": "component",
+      "extension_element": "com_jgive",
+      "extension_folder": "",
       "extension_version": "",
       "config": {}
     },
     {
-      "extension_name": "",
-      "extension_type": "",
+      "extension_name": "plg_authentication_gmail",
+      "extension_type": "plugin",
+      "extension_element": "gmail",
+      "extension_folder": "authentication",
       "extension_version": "",
       "config": {}
     },
     {
-      "extension_name": "",
-      "extension_type": "",
-      "extension_version": "",
-      "config": {}
-    },
-    {
-      "extension_name": "",
-      "extension_type": "",
-      "extension_version": "",
-      "config": {}
-    },
-    {
-      "extension_name": "",
-      "extension_type": "",
+      "extension_name": "com_content",
+      "extension_type": "component",
+      "extension_element": "com_content",
+      "extension_folder": "",
       "extension_version": "",
       "config": {}
     }
